@@ -200,3 +200,24 @@ if (context) {
     if (onscreen && !frame) render(0);
   });
 }
+
+const form = document.querySelector("#request-form");
+const status = document.querySelector("#form-status");
+
+form.addEventListener("submit", event => {
+  event.preventDefault();
+  const data = new FormData(form);
+  const subject = "Solicitud de llamada gratis";
+  const body = [
+    "Nombre: " + data.get("nombre"),
+    "Negocio: " + data.get("negocio"),
+    "Contacto: " + data.get("contacto"),
+    "",
+    data.get("mensaje"),
+  ].join("\n");
+
+  status.textContent = "Envía el borrador desde tu correo. También puedes escribirnos directamente por WhatsApp.";
+  status.hidden = false;
+  window.location.href = form.getAttribute("action") + "?subject=" + encodeURIComponent(subject) +
+    "&body=" + encodeURIComponent(body);
+});

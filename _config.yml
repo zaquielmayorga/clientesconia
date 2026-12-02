@@ -1,0 +1,5 @@
+exclude:
+  - OFL.txt
+  - inter-latin-ext.woff2
+  - inter-latin.woff2
+  - styles.css
