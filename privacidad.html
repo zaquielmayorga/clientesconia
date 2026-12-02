@@ -1,40 +1,30 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="es">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Política de privacidad · Clientes con IA</title>
-<meta name="robots" content="noindex, follow">
-<link rel="icon" href="favicon.png" type="image/png" sizes="32x32">
-<link rel="icon" href="favicon.svg?v=2" type="image/svg+xml" sizes="any">
-<link rel="preload" href="inter-latin.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="styles.css">
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#11130e">
+  <title>Política de privacidad | Clientes con IA</title>
+  <meta name="robots" content="noindex, follow">
+  <link rel="icon" href="/favicon.png" type="image/png" sizes="32x32">
+  <link rel="icon" href="/favicon.svg?v=2" type="image/svg+xml" sizes="any">
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png">
+  <link rel="stylesheet" href="/landing.css">
+  <script type="module" src="/analytics.js"></script>
 </head>
 <body>
-<header class="nav">
-  <div class="container nav-inner">
-    <a href="index.html" class="logo"><img src="logo.svg" alt="Clientes con IA" width="200" height="40"></a>
-    <nav class="nav-links" id="menu">
-      <a href="index.html#servicios">Servicios</a>
-      <a href="index.html#como-funciona">Cómo funciona</a>
-      <a href="index.html#sectores">Sectores</a>
-      <a href="index.html#faq">Preguntas</a>
-      <a href="index.html#contacto" class="btn btn-small">Reserva una llamada</a>
-    </nav>
-    <button class="menu-toggle" aria-label="Abrir menú" aria-expanded="false" aria-controls="menu"><span></span><span></span><span></span></button>
-  </div>
-</header>
-<main>
-<section class="legal-hero">
-  <div class="container narrow">
-    <span class="eyebrow">Información legal</span>
-    <h1>Política de privacidad</h1>
-    <p>Última actualización: 26 de octubre de 2026</p>
-  </div>
-</section>
-<article class="legal">
-  <div class="container narrow">
-
+  <a class="skip" href="#contenido">Saltar al contenido</a>
+  <header class="site-header frame">
+    <a class="brand" href="/" aria-label="Clientes con IA, inicio"><span class="brand-mark" aria-hidden="true"><i></i><i></i><i></i></span><span>Clientes con <span class="brand-ia">IA</span></span></a>
+    <nav aria-label="Navegación principal"><a href="/#servicios">Servicios</a><a href="/#como-funciona">Cómo funciona</a><a href="/#faq">Preguntas</a></nav>
+    <a class="button button-outline" href="/#contacto">Reserva una llamada</a>
+  </header>
+  <main id="contenido" class="legal-page frame">
+    <header>
+      <h1>Política de privacidad</h1>
+      <p class="review-date">Última actualización: 2 de diciembre de 2026</p>
+    </header>
+    <article class="legal-content">
 <p class="note">En resumen: solo usamos tus datos para responderte y, si lo pides, enviarte un presupuesto. No los vendemos, no los cedemos con fines comerciales y no te enviaremos publicidad sin tu permiso.</p>
 
 <h2>1. Responsable del tratamiento</h2>
@@ -47,8 +37,8 @@
 </table>
 
 <h2>2. Qué datos tratamos</h2>
-<p>Tratamos los datos que tú nos facilitas al contactar con nosotros a través del formulario, el correo electrónico o WhatsApp: nombre, nombre y sector de tu negocio, correo electrónico o número de teléfono, y el contenido de tu mensaje. Te pedimos que no incluyas datos especialmente sensibles (por ejemplo, de salud) en tus mensajes.</p>
-<p>Este sitio web no utiliza herramientas de analítica ni de publicidad, y no crea perfiles de los visitantes.</p>
+<p>Tratamos los datos que tú nos facilitas al contactar con nosotros a través de Google Forms, el correo electrónico o WhatsApp: nombre, nombre y sector de tu negocio, correo electrónico o número de teléfono, y el contenido de tu mensaje. Te pedimos que no incluyas datos especialmente sensibles (por ejemplo, de salud) en tus mensajes.</p>
+<p>Si aceptas las cookies de analítica, Google Analytics registra las páginas que visitas, datos técnicos del navegador y los clics de contacto. No enviamos a Analytics el nombre, el correo, el teléfono ni el mensaje del formulario. Puedes retirar tu consentimiento en «Configurar cookies». Consulta la <a href="/politica-cookies.html">política de cookies</a>.</p>
 
 <h2>3. Para qué los usamos</h2>
 <ul>
@@ -68,7 +58,8 @@
 <p>No cedemos tus datos a terceros, salvo obligación legal. Para prestar el servicio utilizamos proveedores que pueden acceder a ellos únicamente para ese fin, como encargados del tratamiento:</p>
 <ul>
   <li><strong>Namecheap, Inc.</strong>: dominio y reenvío del correo electrónico de hola@clientesconia.com.</li>
-  <li><strong>Google (Gmail)</strong>: buzón de correo donde recibimos y respondemos tus mensajes.</li>
+  <li><strong>Google (Forms y Gmail)</strong>: Google Forms registra la solicitud si eliges el formulario. Gmail se usa para responder tus mensajes.</li>
+  <li><strong>Google Analytics</strong>: medición de visitas y clics de contacto si aceptas las cookies de analítica. La base jurídica de esa medición es tu consentimiento.</li>
   <li><strong>WhatsApp (Meta)</strong>: solo si decides escribirnos por WhatsApp.</li>
   <!-- REEMPLAZAR si alojas la web en otro proveedor (Cloudflare Pages, Netlify...) -->
   <li><strong>GitHub, Inc. (GitHub Pages)</strong>: alojamiento del sitio web. Como cualquier servidor web, puede registrar tu dirección IP por motivos técnicos y de seguridad.</li>
@@ -112,12 +103,25 @@
       <a href="politica-cookies.html">Cookies</a>
     </nav>
     <small>© <span id="year">2026</span> Clientes con IA · clientesconia.com</small>
-  </div>
-</footer>
-<script>
-  const t=document.querySelector('.menu-toggle'),m=document.getElementById('menu');
-  t.addEventListener('click',()=>{const o=m.classList.toggle('open');t.setAttribute('aria-expanded',o)});
-  document.getElementById('year').textContent=new Date().getFullYear();
-</script>
+    </article>
+  </main>
+  <footer class="site-footer frame">
+    <a class="brand" href="/" aria-label="Clientes con IA, inicio"><span class="brand-mark" aria-hidden="true"><i></i><i></i><i></i></span><span>Clientes con <span class="brand-ia">IA</span></span></a>
+    <div class="footer-links">
+      <nav aria-label="Servicios">
+        <a href="/automatizacion-ia-empresas/">Automatización con IA</a>
+        <a href="/agentes-ia-empresas/">Agentes de IA</a>
+        <a href="/chatbot-whatsapp-ia/">Chatbot de WhatsApp</a>
+        <a href="/formacion-copilot-empresas/">Formación de Copilot</a>
+        <a href="/agencia-ia-barcelona/">Agencia de IA en Barcelona</a>
+      </nav>
+      <nav aria-label="Información legal">
+        <a href="/aviso-legal.html">Aviso legal</a>
+        <a href="/privacidad.html">Privacidad</a>
+        <a href="/politica-cookies.html">Cookies</a>
+        <button class="cookie-settings" type="button" data-cookie-settings hidden>Configurar cookies</button>
+      </nav>
+    </div>
+  </footer>
 </body>
 </html>
