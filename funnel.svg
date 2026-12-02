@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 580 420">
+  <defs><radialGradient id="g"><stop stop-color="#b5ec2d" stop-opacity=".18"/><stop offset="1" stop-color="#b5ec2d" stop-opacity="0"/></radialGradient><pattern id="grid" width="17" height="17" patternUnits="userSpaceOnUse"><path d="M0 0h17M0 0v17" stroke="#92ba3e" stroke-opacity=".36" fill="none"/></pattern><filter id="light"><feGaussianBlur stdDeviation="3" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter></defs>
+  <ellipse cx="288" cy="216" rx="222" ry="193" fill="url(#g)"/>
+  <g fill="url(#grid)" stroke="#bce849" stroke-linejoin="round"><path d="M287 47l183 80-178 82-184-80z" stroke-width="2"/><path d="M287 161l135 61-131 63-136-63z" opacity=".65"/><path d="M287 265l85 39-82 40-85-39z" opacity=".48"/></g>
+  <g fill="none" stroke="#b5e737" stroke-opacity=".4" stroke-dasharray="3 7"><path d="M108 129l47 93 50 83M470 127l-48 95-50 82M292 209l-1 76-1 59M287 47v218"/></g>
+  <g fill="#e1ff68" filter="url(#light)"><circle cx="206" cy="115" r="2"/><circle cx="241" cy="144" r="2.5"/><circle cx="292" cy="112" r="2"/><circle cx="329" cy="152" r="2.8"/><circle cx="339" cy="96" r="2.3"/><circle cx="385" cy="126" r="2.5"/><circle cx="266" cy="220" r="2.2"/><circle cx="326" cy="242" r="2.3"/><circle cx="288" cy="306" r="2.3"/></g>
+</svg>
