@@ -22,7 +22,6 @@
   <link rel="icon" href="/favicon.svg?v=2" type="image/svg+xml" sizes="any">
   <link rel="apple-touch-icon" href="/apple-touch-icon.png">
   <link rel="stylesheet" href="/landing.css">
-  <script type="module" src="/analytics.js"></script>
   <script type="application/ld+json">
     {
       "@context": "https://schema.org",
@@ -236,16 +235,22 @@
           <h2 id="contacto-titulo">¿Qué parte de tu atención quieres automatizar?</h2>
           <p>Cuéntanos cómo gestionas las consultas o reservas. En una llamada gratuita de 20 minutos vemos qué conviene automatizar primero.</p>
           <div class="contact-links">
-            <a class="button button-outline" data-analytics-event="contact_whatsapp_click" href="https://wa.me/34624060262?text=Hola%2C%20quiero%20informaci%C3%B3n%20sobre%20Clientes%20con%20IA" target="_blank" rel="noopener">Escríbenos por WhatsApp</a>
-            <a class="text-link" data-analytics-event="contact_email_click" href="mailto:hola@clientesconia.com?subject=Quiero%20una%20llamada%20gratis">hola@clientesconia.com</a>
+            <a class="button button-outline" href="https://wa.me/34624060262?text=Hola%2C%20quiero%20informaci%C3%B3n%20sobre%20Clientes%20con%20IA" target="_blank" rel="noopener">Escríbenos por WhatsApp</a>
+            <a class="text-link" href="mailto:hola@clientesconia.com?subject=Quiero%20una%20llamada%20gratis">hola@clientesconia.com</a>
           </div>
         </div>
-        <div class="contact-form">
-          <h3>Solicita una llamada</h3>
-          <p>Déjanos tu nombre, tu correo o WhatsApp y lo que quieres automatizar. Te responderemos para acordar un horario.</p>
-          <a class="button button-primary" data-analytics-event="contact_form_click" href="https://docs.google.com/forms/d/e/1FAIpQLSdNqpuBfNBIatmKQ1XmAbo7l0LS4oeI57DJLUU15LUf6OW69A/viewform?hl=es" target="_blank" rel="noopener noreferrer">Abrir formulario de contacto</a>
-          <p class="form-note">Se abre en Google Forms. Puedes responder sin iniciar sesión.</p>
-        </div>
+        <form id="request-form" action="mailto:hola@clientesconia.com" method="post" enctype="text/plain">
+          <div class="fields">
+            <label>Nombre<input name="nombre" autocomplete="name" maxlength="100" required placeholder="Tu nombre"></label>
+            <label>Negocio<input name="negocio" autocomplete="organization" maxlength="120" placeholder="Nombre y sector"></label>
+          </div>
+          <label>Correo o WhatsApp<input name="contacto" maxlength="254" required placeholder="Para poder responderte"></label>
+          <label><span>¿Qué quieres automatizar? <span class="optional">(opcional)</span></span><textarea name="mensaje" rows="3" maxlength="800" placeholder="Por ejemplo, responder consultas y confirmar citas por WhatsApp."></textarea></label>
+          <label class="consent"><input type="checkbox" name="privacidad" required><span>He leído y acepto la <a class="text-link" href="privacidad.html" target="_blank" rel="noopener">política de privacidad</a>. Usaremos tus datos para responderte.</span></label>
+          <button type="submit" class="button button-primary">Abrir borrador de correo</button>
+          <p class="form-note">El formulario prepara un correo para que lo envíes desde tu aplicación de correo.</p>
+          <p id="form-status" role="status" hidden></p>
+        </form>
       </div>
     </section>
   </main>
@@ -264,7 +269,6 @@
         <a href="/aviso-legal.html">Aviso legal</a>
         <a href="/privacidad.html">Privacidad</a>
         <a href="/politica-cookies.html">Cookies</a>
-        <button class="cookie-settings" type="button" data-cookie-settings hidden>Configurar cookies</button>
       </nav>
     </div>
   </footer>
