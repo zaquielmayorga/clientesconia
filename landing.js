@@ -10,7 +10,7 @@ const stageName = document.querySelector("#stage-name");
 const stage = document.querySelector(".stage");
 const canvas = document.querySelector("#funnel");
 const context = canvas.getContext("2d");
-const reduceMotion = matchMedia("(prefers-reduced-motion: reduce)");
+const animateDemo = matchMedia("(prefers-reduced-motion: no-preference) and (pointer: fine)");
 let selectedPhase = 0;
 let width = 0;
 let height = 0;
@@ -130,7 +130,7 @@ function drawDeck(project, deck, index, time) {
     context.fillRect(x - 1.4, y - 1.4, 2.8, 2.8);
   }
   points[index].forEach((point, position) => {
-    const drift = reduceMotion.matches ? 0 : Math.sin(time * .0016 + position * .7) * (3 + point.weight * 4);
+    const drift = animateDemo.matches ? Math.sin(time * .0016 + position * .7) * (3 + point.weight * 4) : 0;
     const [x, y] = project(point.x, point.y + drift, point.z);
     const size = .8 + Math.pow(point.weight, 2) * (active ? 2 : 1);
     const glow = active && point.weight > .7;
@@ -144,7 +144,7 @@ function drawDeck(project, deck, index, time) {
 
 function draw(time) {
   if (!width || !height) return;
-  const target = reduceMotion.matches ? .6 : .6 + pointer * .24 + Math.sin(time * .00029) * .075;
+  const target = animateDemo.matches ? .6 + pointer * .24 + Math.sin(time * .00029) * .075 : .6;
   angle += (target - angle) * .08;
   const project = projector(angle);
   context.clearRect(0, 0, width, height);
@@ -169,7 +169,7 @@ function draw(time) {
 function render(time) {
   frame = 0;
   draw(time);
-  if (onscreen && !reduceMotion.matches) frame = requestAnimationFrame(render);
+  if (onscreen && animateDemo.matches) frame = requestAnimationFrame(render);
 }
 
 function resize() {
@@ -196,28 +196,7 @@ if (context) {
     pointer = (event.clientX - bounds.left) / bounds.width * 2 - 1;
   });
   stage.addEventListener("pointerleave", () => { pointer = 0; });
-  reduceMotion.addEventListener("change", () => {
+  animateDemo.addEventListener("change", () => {
     if (onscreen && !frame) render(0);
   });
 }
-
-const form = document.querySelector("#request-form");
-const status = document.querySelector("#form-status");
-
-form.addEventListener("submit", event => {
-  event.preventDefault();
-  const data = new FormData(form);
-  const subject = "Solicitud de llamada gratis";
-  const body = [
-    "Nombre: " + data.get("nombre"),
-    "Negocio: " + data.get("negocio"),
-    "Contacto: " + data.get("contacto"),
-    "",
-    data.get("mensaje"),
-  ].join("\n");
-
-  status.textContent = "Envía el borrador desde tu correo. También puedes escribirnos directamente por WhatsApp.";
-  status.hidden = false;
-  window.location.href = form.getAttribute("action") + "?subject=" + encodeURIComponent(subject) +
-    "&body=" + encodeURIComponent(body);
-});
