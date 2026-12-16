@@ -1,0 +1,36 @@
+# Clientes con IA — información ampliada
+
+> Agencia de inteligencia artificial y automatización para pymes de España y Latinoamérica, en remoto desde el área metropolitana de Barcelona. Web: https://clientesconia.com/ · Correo: hola@clientesconia.com · Primera llamada gratuita de 20 minutos.
+
+Titular: Zaquiel Mayorga (persona física), nombre comercial «Clientes con IA». Fuente: https://clientesconia.com/aviso-legal.html
+
+## Qué hacemos
+
+Ayudamos a negocios que reciben consultas, preparan presupuestos o trabajan con citas a responder por WhatsApp, correo y chat web, hacer seguimiento y agendar con IA. El equipo humano recibe las conversaciones que requieren atención personal.
+
+Proceso: 1) revisamos tu proceso en una llamada; 2) configuramos y probamos el asistente con las respuestas de tu negocio y definimos cuándo interviene tu equipo; 3) lo activamos en tus canales y revisamos las primeras conversaciones.
+
+Ejemplos por sector: inmobiliarias (consultas sobre inmuebles y visitas), tiendas online (productos, envíos, devoluciones), clínicas y centros de estética (reservas y recordatorios), restaurantes (carta y reservas), servicios profesionales (datos de primera consulta y reuniones).
+
+## Automatización con IA para empresas
+URL: https://clientesconia.com/automatizacion-ia-empresas/
+Conectamos formularios, correo, WhatsApp, agendas y CRM con n8n o Make. Procesos típicos: captación (registro en CRM, asignación y acuse de recibo), seguimiento (avisos que se detienen cuando la persona responde) e informes (tiempos de respuesta y pérdidas por paso). Reglas para tareas predecibles; un agente cuando hay que interpretar mensajes libres. Elegimos n8n o Make según integraciones, volumen y quién mantendrá el flujo. Se puede trabajar con el CRM actual si tiene integraciones o acceso.
+
+## Agentes de IA para empresas
+URL: https://clientesconia.com/agentes-ia-empresas/
+Agentes que responden con información aprobada por la empresa, preguntan qué necesita el contacto, resumen la conversación, guardan datos en el CRM, proponen citas y derivan lo urgente o ambiguo. Antes de activarlos se prueban con preguntas reales, preguntas sin información y casos de derivación; en el piloto se revisan calidad y derivaciones. Pueden seguir el tono de la empresa.
+
+## Chatbot de WhatsApp con IA para pymes
+URL: https://clientesconia.com/chatbot-whatsapp-ia/
+Responde dudas habituales, recoge datos para presupuestos o citas y se conecta a agenda o CRM. Puede enviar recordatorios cuando WhatsApp Business, el permiso del contacto y las reglas aplicables lo permiten. Conservar el número actual depende de la configuración de la cuenta de WhatsApp Business y de la integración.
+
+## Formación de Microsoft Copilot para empresas
+URL: https://clientesconia.com/formacion-copilot-empresas/
+Talleres prácticos, presenciales o en remoto según se acuerde, adaptados a las licencias disponibles (Copilot Chat o Microsoft 365 Copilot). Contenido: uso básico de Copilot Chat, tareas del equipo (redactar correos, resumir documentos, listas de trabajo) y uso responsable de datos. Se puede trabajar con datos ficticios o anonimizados.
+
+## Agencia de IA en Barcelona
+URL: https://clientesconia.com/agencia-ia-barcelona/
+Servicio en remoto para pymes de Barcelona y su área metropolitana, y también del resto de España y Latinoamérica. En la primera llamada se elige un proceso a probar y una métrica (p. ej. tiempo hasta la primera respuesta).
+
+## Precios
+La llamada inicial de 20 minutos es gratuita. El presupuesto depende del proceso, canales, integraciones, volumen y soporte; el alcance y los gastos recurrentes se acuerdan antes de empezar. No hay tarifas públicas.

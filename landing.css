@@ -242,6 +242,15 @@ form .button { justify-self: start; margin-top: .15rem; }
 }
 .service-links a:hover { background: #e1efc9; border-color: #68794c; }
 .service-links span { display: block; margin-top: .25rem; color: #505644; font-size: .92rem; font-weight: 400; }
+.breadcrumb {
+  padding-block: 1.15rem 0;
+  color: var(--muted);
+  font-size: .84rem;
+  line-height: 1.4;
+}
+.breadcrumb a:hover { color: var(--accent); }
+.breadcrumb [aria-current="page"] { color: var(--ink); }
+.breadcrumb + .service-hero { padding-top: clamp(1.6rem, 3.5vw, 2.75rem); }
 .service-hero { padding-block: clamp(3.5rem, 9vw, 8rem); }
 .service-hero h1, .legal-page h1 { margin-top: 0; overflow-wrap: anywhere; max-width: 18ch; }
 .service-hero .hero-description { max-width: 58ch; }
