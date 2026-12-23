@@ -18,7 +18,7 @@ Conectamos formularios, correo, WhatsApp, agendas y CRM con n8n o Make. Procesos
 
 ## Agentes de IA para empresas
 URL: https://clientesconia.com/agentes-ia-empresas/
-Agentes que responden con información aprobada por la empresa, preguntan qué necesita el contacto, resumen la conversación, guardan datos en el CRM, proponen citas y derivan lo urgente o ambiguo. Antes de activarlos se prueban con preguntas reales, preguntas sin información y casos de derivación; en el piloto se revisan calidad y derivaciones. Pueden seguir el tono de la empresa.
+Agentes que responden con información aprobada por la empresa, preguntan qué necesita el contacto, resumen la conversación, guardan datos en el CRM, proponen citas y derivan lo urgente o ambiguo. También pueden cubrir la primera línea de atención al cliente: responder consultas repetidas y pasar a una persona lo que requiere criterio. Antes de activarlos se prueban con preguntas reales, preguntas sin información y casos de derivación; en el piloto se revisan calidad y derivaciones. Pueden seguir el tono de la empresa.
 
 ## Chatbot de WhatsApp con IA para pymes
 URL: https://clientesconia.com/chatbot-whatsapp-ia/
@@ -30,7 +30,7 @@ Talleres prácticos, presenciales o en remoto según se acuerde, adaptados a las
 
 ## Agencia de IA en Barcelona
 URL: https://clientesconia.com/agencia-ia-barcelona/
-Servicio en remoto para pymes de Barcelona y su área metropolitana, y también del resto de España y Latinoamérica. En la primera llamada se elige un proceso a probar y una métrica (p. ej. tiempo hasta la primera respuesta).
+Servicio en remoto para pymes de Barcelona y su área metropolitana, y también del resto de España y Latinoamérica. Incluye la implantación de un chatbot con IA cuando WhatsApp, el correo o la web concentran las consultas. En la primera llamada se elige un proceso a probar y una métrica (p. ej. tiempo hasta la primera respuesta).
 
 ## Precios
 La llamada inicial de 20 minutos es gratuita. El presupuesto depende del proceso, canales, integraciones, volumen y soporte; el alcance y los gastos recurrentes se acuerdan antes de empezar. No hay tarifas públicas.
