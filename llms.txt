@@ -7,10 +7,10 @@ Clientes con IA es el nombre comercial de Zaquiel Mayorga (persona física). No 
 ## Servicios
 
 - [Automatización con IA para empresas](https://clientesconia.com/automatizacion-ia-empresas/): Conecta formularios, correo, WhatsApp, agendas y CRM con n8n o Make para automatizar captación, seguimiento e informes.
-- [Agentes de IA para empresas](https://clientesconia.com/agentes-ia-empresas/): Agentes que responden con la información de tu empresa, cualifican consultas, registran datos en el CRM y proponen citas, con derivación a una persona.
+- [Agentes de IA para empresas](https://clientesconia.com/agentes-ia-empresas/): Agentes que responden con la información de tu empresa, cubren la primera línea de atención al cliente, cualifican consultas, registran datos en el CRM y proponen citas, con derivación a una persona.
 - [Chatbot de WhatsApp con IA para pymes](https://clientesconia.com/chatbot-whatsapp-ia/): Atiende dudas habituales, recoge datos para presupuestos y coordina citas y recordatorios desde WhatsApp Business.
 - [Formación de Microsoft Copilot para empresas](https://clientesconia.com/formacion-copilot-empresas/): Talleres prácticos, también en remoto, para aplicar Copilot Chat y Microsoft 365 Copilot a las tareas diarias del equipo.
-- [Agencia de IA para empresas de Barcelona](https://clientesconia.com/agencia-ia-barcelona/): Servicio en remoto para pymes de Barcelona y su área metropolitana (inmobiliarias, centros de estética, empresas de servicios).
+- [Agencia de IA para empresas de Barcelona](https://clientesconia.com/agencia-ia-barcelona/): Servicio en remoto para pymes de Barcelona y su área metropolitana, incluido un chatbot con IA cuando las consultas llegan por WhatsApp, correo o la web (inmobiliarias, centros de estética, empresas de servicios).
 
 ## Cómo trabajamos
 
